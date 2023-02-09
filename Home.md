@@ -1,5 +1,5 @@
 # Welcome to the BinaryBandits wiki!
-### Team Members:
+## Team Members:
 | GitHub Name    | Full Name        | CCID          |
 | ---------------|------------------|---------------|
 | AdvikMehta     | Advik Mehta      | advik         |
@@ -9,4 +9,9 @@
 | Sukhnoor-K     | Sukhnoor Khehra  | skhehra       |
 | vmaoued        | Vera Maoued      | vmaoued       |
 
-## Project Deliverables:
+## Project Milestones:
+### Project Part 2
+* [Project Backlog](https://github.com/orgs/CMPUT301W23T06/projects/2)
+* Storyboard & Mockup
+* CRC Cards
+
