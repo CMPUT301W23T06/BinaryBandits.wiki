@@ -12,6 +12,6 @@
 ## Project Milestones:
 ### Project Part 2
 * [Project Backlog](https://github.com/orgs/CMPUT301W23T06/projects/2)
-* Storyboard & Mockup
+* User Interface Mockups & Storyboard Sequences
 * CRC Cards
 
