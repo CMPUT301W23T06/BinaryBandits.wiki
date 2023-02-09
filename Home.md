@@ -8,3 +8,5 @@
 | logan11111     | Logan Hepfner    | hepfner       |
 | Sukhnoor-K     | Sukhnoor Khehra  | skhehra       |
 | vmaoued        | Vera Maoued      | vmaoued       |
+
+## Project Deliverables:
