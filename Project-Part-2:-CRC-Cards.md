@@ -14,4 +14,20 @@
 | Displays buttons that allow the user to navigate to other pages    |               |
 |                  |               |
 
-# 
+# QRCode
+
+# QRCodeEditActivity
+
+# QRCodeActivity
+
+# Geolocation
+
+# GeolocationActivity
+
+# LeaderboardActivity
+
+# MainActivity
+
+# Image
+
+# Map
