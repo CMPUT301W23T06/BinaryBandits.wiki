@@ -13,5 +13,5 @@
 ### Project Part 2
 * [Project Backlog](https://github.com/orgs/CMPUT301W23T06/projects/2)
 * User Interface Mockups & Storyboard Sequences
-* CRC Cards
+* [CRC Cards](https://github.com/CMPUT301W23T06/BinaryBandits/wiki/Project-Part-2:-CRC-Cards)
 
