@@ -40,25 +40,55 @@
 | Sorts the list of players by total score | |
 
 # QRCode
+| Responsibilities | Collaborators |
+|------------------|---------------|
 
 # QRCodeEditActivity
+| Responsibilities | Collaborators |
+|------------------|---------------|
 
 # QRCodeActivity
+| Responsibilities | Collaborators |
+|------------------|---------------|
 
 # QRCodeDB
+| Responsibilities | Collaborators |
+|------------------|---------------|
 
 # QRCodeDBConnector
+| Responsibilities | Collaborators |
+|------------------|---------------|
 
 # QRCodeController
+| Responsibilities | Collaborators |
+|------------------|---------------|
 
 # Geolocation
+| Responsibilities | Collaborators |
+|------------------|---------------|
 
 # GeolocationActivity
+| Responsibilities | Collaborators |
+|------------------|---------------|
 
 # LeaderboardActivity
+| Responsibilities | Collaborators |
+|------------------|---------------|
 
 # MainActivity
+| Responsibilities | Collaborators |
+|------------------|---------------|
 
 # Map
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Displays a map showing QRCodes near the player's current location | Geolocation |
+| Displays markers at QRCode geolocations | |
+
 
 # Comment
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Keeps the author of the comment (a player) | Player |
+| Keeps the text of the comment | |
+| Keeps the date of the comment | |
