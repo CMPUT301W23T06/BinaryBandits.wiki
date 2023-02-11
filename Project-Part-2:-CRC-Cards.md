@@ -74,6 +74,10 @@
 # LeaderboardActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
+| Display list of all users based off total score | Player |
+| Search bar at top to search by username for other users |    |
+| Display drop down menu of users below search bar after entry of username |     |
+| each user displayed is clickable |    |     
 
 # MainActivity
 | Responsibilities | Collaborators |
