@@ -76,6 +76,10 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 
+# Leaderboard
+| Responsibilities | Collaborators |
+|------------------|---------------|
+
 # LeaderboardActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
