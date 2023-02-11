@@ -1,21 +1,27 @@
 # Player
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Keeps a unique username of the Player | QRCode |
+| Keeps a username of the Player | QRCode |
 | Keeps contact information of the Player | |
 | Keeps a score of the Player |  | 
 | Keeps a Player's avatar as an image | |
 | Keeps total QR codes scanned by the Player | |
-| Keeps list of QRCodes a user has scanned | |
+| Keeps list of QRCodes a Player has scanned | |
 
 # PlayerActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Displays a list of QR codes a Player has scanned (name and photo of location) | Player | 
 | Allow players to select a QR code and go to QRCodeActivity | QRCode |
-| Displays the player's highest and lowest scores (through queries from PlayerController) | PlayerController |
-| Displays the player's username and their avatar | |
-| Displays buttons that allow the player to navigate to other pages | |
+| Displays the Player's highest and lowest scores (through queries from PlayerController) | PlayerController |
+| Displays the Player's username and their avatar | |
+| Displays buttons that allow the Player to navigate to other pages | |
+
+# PlayerSignupActivity
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Displays text fields for new players to enter their username and contact information | PlayerController |
+| Displays a button that sends the inputted username and contact information to PlayerController when clicked | |
 
 # PlayerDB
 | Responsibilities | Collaborators |
@@ -75,6 +81,9 @@
 # GeolocationActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
+| Displays a map showing QRCodes near the Player's current location | QRCode |
+| Displays a search bar to allow Players to search by using geolocation | Geolocation |
+| Allows a Player to click on a QRCode on the map to go to QRCodeActivity | |
 
 # Leaderboard
 | Responsibilities | Collaborators |
@@ -86,7 +95,7 @@
 | Display list of all users based off total score | Player |
 | Search bar at top to search by username for other users | PlayerController |
 | Display drop down menu of users below search bar after entry of username |     |
-| each user displayed is clickable |    |     
+| Each user displayed is clickable |    |     
 
 # MainActivity
 | Responsibilities | Collaborators |
@@ -97,8 +106,8 @@
 # Map
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Displays a map showing QRCodes near the player's current location | Geolocation |
-| Displays markers at QRCode geolocations | QRCodeController |
+| Keeps a representation of a map | Geolocation |
+| Stores a list of QRCode geolocations | QRCodeController |
 
 
 # Comment
