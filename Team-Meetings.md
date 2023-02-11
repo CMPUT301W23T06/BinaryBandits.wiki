@@ -1,10 +1,27 @@
-## Meeting Log:
-|     Date       |   Start Time     |    End Time   |Missing Members|
-| ---------------|------------------|---------------|---------------|
-|  February 8th  |      2:00pm      |     4:40pm    |      N/A      |
+## Meeting Logs:
+|     Date       |   Start Time     |    End Time   |      Type     |Missing Members|
+| ---------------|------------------|---------------|---------------|---------------|
+|  February 8th  |      2:00pm      |     4:40pm    |   In person   |     N/A       |
 
+Topics discussed:
+- Designed rough draft of UI design
+- Planned app functionality and how we intend to implement user stories
+- Discussed each user story as a team and determined their risk level and story points
+- Assigned roles for UI design, Project backlog and wiki, and CRC cards amongst pairs 
+- Planned our next meeting to be Saturday, Feb 11th
+
+|     Date       |   Start Time     |    End Time   |      Type     |Missing Members|
+| ---------------|------------------|---------------|---------------|---------------|
+| February 11th  |      3:00pm      |     4:00pm    |   Call        | Advik Mehta   |
+
+Topics discussed:
+- Reviewed UI design as a group and gave feedback
+- Reviewed CRC cards as a group and gave feedback
+- Assigned roles for story board flow diagram and page description
+- Discussed goals for half way check point
+- Planned our next meeting for tomorrow, February 9th, with hopes of finalizing Project Part 2
 
 ## Planned Meeting:
-|     Date       |   Start Time     |    End Time   |    Location   |
-| ---------------|------------------|---------------|---------------|
-|                |                  |               |               |
+|     Date       |      Type        |  
+| ---------------|------------------|
+|     Feb 12     |       Call       | 
