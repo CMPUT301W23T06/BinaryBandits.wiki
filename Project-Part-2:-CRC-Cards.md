@@ -2,6 +2,7 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Keeps a unique username of the Player | QRCode |
+| Keeps contact information of the Player | |
 | Keeps a score of the Player |  | 
 | Keeps a Player's avatar as an image | |
 | Keeps total QR codes scanned by the Player | |
@@ -10,18 +11,18 @@
 # PlayerActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Displays a list of QR codes a user has scanned (name and photo of location if applicable) | Player | 
-| Allow users to select a QR code and go to QRCodeActivity      | QRCode |
+| Displays a list of QR codes a Player has scanned (name and photo of location) | Player | 
+| Allow players to select a QR code and go to QRCodeActivity | QRCode |
 | Displays the player's highest and lowest scores (through queries from PlayerController) | PlayerController |
 | Displays the player's username and their avatar | |
-| Displays buttons that allow the user to navigate to other pages | |
+| Displays buttons that allow the player to navigate to other pages | |
 
 # PlayerDB
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Creates a new Player with a username, score (initially 0), avatar, number of QRCodes scanned (initially 0), and a list of QRCodes scanned (initially empty) in the Firebase Firestore database | PlayerController |
-| Reads the values of a Player in the Firebase Firestore database | PlayerDBConnector |
-| Updates the values of a Player in the Firebase Firestore database | Player | 
+| Creates a new Player with a username, score (initially 0), avatar, number of QRCodes scanned (initially 0), and a list of QRCodes scanned (initially empty) in the Firebase Firestore database | PlayerDBConnector |
+| Reads the values of a Player in the Firebase Firestore database | Player |
+| Updates the values of a Player in the Firebase Firestore database | | 
 | Deletes a Player from the Firebase Firestore database | |
 
 # PlayerDBConnector
@@ -34,7 +35,8 @@
 |------------------|---------------|
 | Keeps a list of Players | PlayerDB |
 | Add a player to the list of Players and updates PlayerDB to reflect the changes | PlayerActivity |
-| Updates PlayerDB by editing a Player | Player |
+| Ensures that a new Player's username is unique | Player |
+| Updates PlayerDB by editing a Player |  |
 | Delete a player from the list of players and updates PlayerDB to reflect the changes | |
 | Gets and keeps the most current values of every Player in the list of Players | |
 | Provides LeaderboardActivity with a list of all players queried from PlayerDB | |
@@ -85,6 +87,8 @@
 # MainActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
+| Displays a button that allows players to scan QRCodes | |
+| Displays buttons that allow players to navigate to other pages | |
 
 # Map
 | Responsibilities | Collaborators |
