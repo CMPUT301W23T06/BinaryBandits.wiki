@@ -1,20 +1,20 @@
 # Player
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Keeps a unique username of the Player               | QRCode       |
-| Keeps a score of the Player                |  | 
+| Keeps a unique username of the Player | QRCode |
+| Keeps a score of the Player |  | 
 | Keeps a Player's avatar as an image | |
-| Keeps total QR codes scanned by the Player             |                |
+| Keeps total QR codes scanned by the Player | |
 | Keeps list of QRCodes a user has scanned | |
 
 # PlayerActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Displays a list of QR codes a user has scanned (name and photo of location if applicable) | Player          |
-| Allow users to select a QR code and go to QRCodeActivity      | QRCode          |
-| Displays the player's highest and lowest scores (through queries from PlayerController) | PlayerController              |
+| Displays a list of QR codes a user has scanned (name and photo of location if applicable) | Player | 
+| Allow users to select a QR code and go to QRCodeActivity      | QRCode |
+| Displays the player's highest and lowest scores (through queries from PlayerController) | PlayerController |
 | Displays the player's username and their avatar | |
-| Displays buttons that allow the user to navigate to other pages    |               |
+| Displays buttons that allow the user to navigate to other pages | |
 
 # PlayerDB
 | Responsibilities | Collaborators |
@@ -32,12 +32,14 @@
 # PlayerController
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Keeps a list of players | PlayerDB |
-| Add a player to the list of players and updates PlayerDB to reflect the changes | PlayerActivity |
+| Keeps a list of Players | PlayerDB |
+| Add a player to the list of Players and updates PlayerDB to reflect the changes | PlayerActivity |
 | Updates PlayerDB by editing a Player | Player |
 | Delete a player from the list of players and updates PlayerDB to reflect the changes | |
+| Gets and keeps the most current values of every Player in the list of Players | |
 | Provides LeaderboardActivity with a list of all players queried from PlayerDB | |
 | Sorts the list of players by total score | |
+| Notifies the Player class to update its values | |
 
 # QRCode
 | Responsibilities | Collaborators |
@@ -66,6 +68,7 @@
 # Geolocation
 | Responsibilities | Collaborators |
 |------------------|---------------|
+| Keeps the GPS coordinates of a Geolocation | |
 
 # GeolocationActivity
 | Responsibilities | Collaborators |
@@ -75,7 +78,7 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Display list of all users based off total score | Player |
-| Search bar at top to search by username for other users |    |
+| Search bar at top to search by username for other users | PlayerController |
 | Display drop down menu of users below search bar after entry of username |     |
 | each user displayed is clickable |    |     
 
@@ -87,7 +90,7 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Displays a map showing QRCodes near the player's current location | Geolocation |
-| Displays markers at QRCode geolocations | |
+| Displays markers at QRCode geolocations | QRCodeController |
 
 
 # Comment
