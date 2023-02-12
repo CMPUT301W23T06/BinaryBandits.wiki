@@ -87,8 +87,8 @@
 # MapActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Displays a map showing QRCodes near the Player's current location | QRCode |
-| Displays a search bar to allow Players to search by using geolocation | Geolocation |
+| Displays a map showing QRCodes near the Player's current location | MapController |
+| Displays a search bar to allow Players to search by using geolocation | Map |
 | Allows a Player to click on a QRCode on the map to go to QRCodeActivity | |
 
 # MapController
@@ -99,13 +99,14 @@
 # Leaderboard
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Keeps a list of Players sorted by score | PlayerController |
+| Keeps a sorted list of Players | PlayerController |
 
 # LeaderboardActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Display list of all users based off total score | Player |
-| Search bar at top to search by username for other users | Leaderboard |
+| Display list of all users based off highest scoring unique QRCode | Leaderboard |
+| Search bar at top to search by username for other users | LeaderboardController |
 | Display drop down menu of users below search bar after entry of username |     |
 | Each user displayed is clickable |  |     
 
