@@ -1,3 +1,9 @@
+## Planned Meeting:
+|     Date       |      Type        |  
+| ---------------|------------------|
+|     Feb 12     |       Call       | 
+
+
 ## Lab Meetings:
 |     Date       |   Start Time     |    End Time   |      Type     |Missing Members|
 | ---------------|------------------|---------------|---------------|---------------|
@@ -31,7 +37,3 @@ Topics discussed:
 - Discussed goals for half way check point
 - Planned our next meeting for tomorrow, February 12th, with hopes of finalizing Project Part 2
 
-## Planned Meeting:
-|     Date       |      Type        |  
-| ---------------|------------------|
-|     Feb 12     |       Call       | 
