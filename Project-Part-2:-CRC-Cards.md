@@ -78,12 +78,23 @@
 |------------------|---------------|
 | Keeps the GPS coordinates of a Geolocation | |
 
-# GeolocationActivity
+# Map
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Keeps a representation of a map | Geolocation |
+| Stores a list of QRCode geolocations | QRCodeController |
+
+# MapActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Displays a map showing QRCodes near the Player's current location | QRCode |
 | Displays a search bar to allow Players to search by using geolocation | Geolocation |
 | Allows a Player to click on a QRCode on the map to go to QRCodeActivity | |
+
+# MapController
+| Responsibilities | Collaborators |
+|------------------|---------------|
+
 
 # Leaderboard
 | Responsibilities | Collaborators |
@@ -98,18 +109,15 @@
 | Display drop down menu of users below search bar after entry of username |     |
 | Each user displayed is clickable |  |     
 
+# LeaderboardController
+| Responsibilities | Collaborators |
+|------------------|---------------|
+
 # MainActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Displays a button that allows players to scan QRCodes | |
 | Displays buttons that allow players to navigate to other pages | |
-
-# Map
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Keeps a representation of a map | Geolocation |
-| Stores a list of QRCode geolocations | QRCodeController |
-
 
 # Comment
 | Responsibilities | Collaborators |
