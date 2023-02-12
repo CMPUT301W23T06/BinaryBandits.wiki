@@ -131,7 +131,7 @@
 # MainActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Displays a button that allows players to scan QRCodes | |
+| Displays a button that allows players to scan QRCodes (goes to ScannerActivity) | |
 | Displays buttons that allow players to navigate to other pages | |
 
 # Comment
