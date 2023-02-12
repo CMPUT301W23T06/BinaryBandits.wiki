@@ -45,8 +45,8 @@
 | Updates PlayerDB by editing a Player | PlayerSignupActivity |
 | Delete a player from the list of players and updates PlayerDB to reflect the changes | |
 | Gets and keeps the most current values of every Player in the list of Players | |
-| Provides LeaderboardActivity with a list of all players queried from PlayerDB | |
-| Sorts the list of players by total score | |
+| Provides Leaderboard with a list of all players queried from PlayerDB | |
+| Sorts the list of players by total score and highest scoring QRCode | |
 | Notifies the Player class to update its values | |
 
 # QRCode
@@ -88,14 +88,15 @@
 # Leaderboard
 | Responsibilities | Collaborators |
 |------------------|---------------|
+| Keeps a list of Players sorted by score | PlayerController |
 
 # LeaderboardActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Display list of all users based off total score | Player |
-| Search bar at top to search by username for other users | PlayerController |
+| Search bar at top to search by username for other users | Leaderboard |
 | Display drop down menu of users below search bar after entry of username |     |
-| Each user displayed is clickable |    |     
+| Each user displayed is clickable |  |     
 
 # MainActivity
 | Responsibilities | Collaborators |
