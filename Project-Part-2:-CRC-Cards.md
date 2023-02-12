@@ -44,6 +44,7 @@
 | Ensures that a new Player's username is unique | Player |
 | Updates PlayerDB by editing a Player | PlayerSignupActivity |
 | Delete a player from the list of players and updates PlayerDB to reflect the changes | |
+| Removes a QRCode from a Player's list of QRCodes scanned and updates PlayerDB to reflect the changes | |
 | Gets and keeps the most current values of every Player in the list of Players | |
 | Sorts the list of players by total score or highest scoring QRCode | |
 | Provides Leaderboard with a sorted list of all players queried from PlayerDB | |
