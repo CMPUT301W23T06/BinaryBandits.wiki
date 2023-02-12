@@ -1,7 +1,7 @@
 ## Lab Meetings:
 |     Date       |   Start Time     |    End Time   |      Type     |Missing Members|
 | ---------------|------------------|---------------|---------------|---------------|
-|  February 9th  |      2:00pm      |     4:40pm    |   Lab         |     N/A       |
+|  February 9th  |      6:00pm      |     7:20pm    |   Lab         |     N/A       |
 
 Takeaways:
 - Work on completing parts of every deliverable before meeting with the TA rather than completing an entire deliverable
