@@ -29,7 +29,7 @@ Topics discussed:
 - Reviewed CRC cards as a group and gave feedback
 - Assigned roles for story board flow diagram and page description
 - Discussed goals for half way check point
-- Planned our next meeting for tomorrow, February 9th, with hopes of finalizing Project Part 2
+- Planned our next meeting for tomorrow, February 12th, with hopes of finalizing Project Part 2
 
 ## Planned Meeting:
 |     Date       |      Type        |  
