@@ -45,8 +45,8 @@
 | Updates PlayerDB by editing a Player | PlayerSignupActivity |
 | Delete a player from the list of players and updates PlayerDB to reflect the changes | |
 | Gets and keeps the most current values of every Player in the list of Players | |
-| Provides Leaderboard with a list of all players queried from PlayerDB | |
-| Sorts the list of players by total score and highest scoring QRCode | |
+| Sorts the list of players by total score or highest scoring QRCode | |
+| Provides Leaderboard with a sorted list of all players queried from PlayerDB | |
 | Notifies the Player class to update its values | |
 
 # QRCode
@@ -73,6 +73,22 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 
+# ScannerActivity
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Display the Player's camera | ScannerController |
+| Indicate when a QRCode is detected and allow Players to scan a QRCode | |
+| Prompt Players to take a photo of the location of a QRCode | |
+| Display buttons that allow Players to accept or decline Geolocation recording | |
+
+# ScannerController
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Validates the scanned QRCode | ScannerActivity |
+| Record Geolocation only if Player accepts Geolocation recording | |
+| Produces a hash used to score a QRCode | |
+| Prompts QRCodeController to create a new QRCode | |
+
 # Geolocation
 | Responsibilities | Collaborators |
 |------------------|---------------|
@@ -82,37 +98,35 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Keeps a representation of a map | Geolocation |
-| Stores a list of QRCode geolocations | QRCodeController |
+| Keeps a list of nearby QRCodes | QRCode |
+| Asks QRCode class for Geolocation of each nearby QRCode | |
 
 # MapActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Displays a map showing QRCodes near the Player's current location | MapController |
 | Displays a search bar to allow Players to search by using geolocation | Map |
+| Displays QRCodes near the Geolocation entered in the search bar | Geolocation |
 | Allows a Player to click on a QRCode on the map to go to QRCodeActivity | |
-
-# MapController
-| Responsibilities | Collaborators |
-|------------------|---------------|
-
 
 # Leaderboard
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Keeps a sorted list of Players | PlayerController |
+| Keeps a sorted list of Players | Player |
 
 # LeaderboardActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Display list of all users based off total score | Player |
-| Display list of all users based off highest scoring unique QRCode | Leaderboard |
-| Search bar at top to search by username for other users | LeaderboardController |
-| Display drop down menu of users below search bar after entry of username |     |
-| Each user displayed is clickable |  |     
+| Display list of all Players based off total score or highest scoring unique QRCode | Player |
+| Each Player displayed is clickable (goes to PlayerActivity) | Leaderboard |
+| Search bar at top to search by username for other Players | LeaderboardController |
+| Display drop down menu of Player below search bar after entry of username |     |    
 
-# LeaderboardController
+# LeaderboardSearchActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
+| Display results of a Player search as a list of Players with usernames containing input in search bar | LeaderboardController |
+| Each Player displayed is clickable (goes to PlayerActivity) | PlayerController |
 
 # MainActivity
 | Responsibilities | Collaborators |
