@@ -1,3 +1,13 @@
+## Lab Meetings:
+|     Date       |   Start Time     |    End Time   |      Type     |Missing Members|
+| ---------------|------------------|---------------|---------------|---------------|
+|  February 9th  |      2:00pm      |     4:40pm    |   Lab         |     N/A       |
+
+Takeaways:
+- Work on completing parts of every deliverable before meeting with the TA rather than completing an entire deliverable
+- Divide tasks so that at most 2-3 members are working on the same task. It is inefficient to unnecessarily involve all team members in a simple task.
+- Continue to ask questions when needed!
+
 ## Meeting Logs:
 |     Date       |   Start Time     |    End Time   |      Type     |Missing Members|
 | ---------------|------------------|---------------|---------------|---------------|
