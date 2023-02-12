@@ -16,6 +16,7 @@
 | Displays the Player's highest and lowest scores (through queries from PlayerController) | PlayerController |
 | Displays the Player's username and their avatar | |
 | Displays buttons that allow the Player to navigate to other pages | |
+| Displays buttons that allow players to navigate to other pages | |
 
 # PlayerSignupActivity
 | Responsibilities | Collaborators |
@@ -40,12 +41,12 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Keeps a list of Players | PlayerDB |
-| Add a player to the list of Players and updates PlayerDB to reflect the changes | PlayerActivity |
-| Ensures that a new Player's username is unique | Player |
-| Updates PlayerDB by editing a Player | PlayerSignupActivity |
+| Add a player to the list of Players and updates PlayerDB to reflect the changes | Player |
+| Ensures that a new Player's username is unique | PlayerActivity |
+| Updates PlayerDB by editing a Player | |
 | Delete a player from the list of players and updates PlayerDB to reflect the changes | |
 | Removes a QRCode from a Player's list of QRCodes scanned and updates PlayerDB to reflect the changes | |
-| Gets and keeps the most current values of every Player in the list of Players | |
+| Gets and keeps the most current values of every Player in the list of Players from PlayerDB | |
 | Sorts the list of players by total score or highest scoring QRCode | |
 | Provides Leaderboard with a sorted list of all players queried from PlayerDB | |
 | Notifies the Player class to update its values | |
@@ -81,6 +82,7 @@
 | Indicate when a QRCode is detected and allow Players to scan a QRCode | |
 | Prompt Players to take a photo of the location of a QRCode | |
 | Display buttons that allow Players to accept or decline Geolocation recording | |
+| Displays buttons that allow players to navigate to other pages | |
 
 # ScannerController
 | Responsibilities | Collaborators |
@@ -109,6 +111,7 @@
 | Displays a search bar to allow Players to search by using geolocation | |
 | Displays QRCodes near the Geolocation entered in the search bar | |
 | Allows a Player to click on a QRCode on the map to go to QRCodeActivity | |
+| Displays buttons that allow players to navigate to other pages | |
 
 # Leaderboard
 | Responsibilities | Collaborators |
@@ -122,14 +125,16 @@
 | Each Player displayed is clickable (goes to PlayerActivity) | Leaderboard |
 | Search bar at top to search by username for other Players | |
 | Display drop down menu of Player below search bar after entry of username | |    
+| Displays buttons that allow players to navigate to other pages | |
 
 # LeaderboardSearchActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Display results of a Player search as a list of Players with usernames containing input in search bar | PlayerController |
 | Each Player displayed is clickable (goes to PlayerActivity) | |
+| Displays buttons that allow players to navigate to other pages | |
 
-# MainActivity
+# HomeActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Displays a button that allows players to scan QRCodes (goes to ScannerActivity) | |
