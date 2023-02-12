@@ -104,9 +104,9 @@
 # MapActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Displays a map showing QRCodes near the Player's current location | MapController |
-| Displays a search bar to allow Players to search by using geolocation | Map |
-| Displays QRCodes near the Geolocation entered in the search bar | Geolocation |
+| Displays a map showing QRCodes near the Player's current location | Map |
+| Displays a search bar to allow Players to search by using geolocation | |
+| Displays QRCodes near the Geolocation entered in the search bar | |
 | Allows a Player to click on a QRCode on the map to go to QRCodeActivity | |
 
 # Leaderboard
@@ -119,14 +119,14 @@
 |------------------|---------------|
 | Display list of all Players based off total score or highest scoring unique QRCode | Player |
 | Each Player displayed is clickable (goes to PlayerActivity) | Leaderboard |
-| Search bar at top to search by username for other Players | LeaderboardController |
-| Display drop down menu of Player below search bar after entry of username |     |    
+| Search bar at top to search by username for other Players | |
+| Display drop down menu of Player below search bar after entry of username | |    
 
 # LeaderboardSearchActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Display results of a Player search as a list of Players with usernames containing input in search bar | LeaderboardController |
-| Each Player displayed is clickable (goes to PlayerActivity) | PlayerController |
+| Display results of a Player search as a list of Players with usernames containing input in search bar | PlayerController |
+| Each Player displayed is clickable (goes to PlayerActivity) | |
 
 # MainActivity
 | Responsibilities | Collaborators |
