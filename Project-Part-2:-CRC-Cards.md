@@ -115,11 +115,12 @@
 | Calculate SHA-256 hash | Comment |
 | Generate unique name for QR code | Player |
 | Generate unique visual representation for QR code | QRCodeDB |
-| Calculate points for QR code | |
+| Calculate points for QR code | ScannerController |
 | Calculate no. of players that scan QR code | |
 | Link comment to a QR code | |
 | Get all comments on a QR code | |
-| Delete a QR code scan | |
+| Updates QRCodeDB by editing a QRCode | |
+| Delete a QRCode from QRCodeDB by deleting a QRCode from the list of QRCodes | |
 
 # ScannerFragment
 | Responsibilities | Collaborators |
