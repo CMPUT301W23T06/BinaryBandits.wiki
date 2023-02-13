@@ -18,7 +18,7 @@
 | Displays buttons that allow the Player to navigate to other pages | |
 | Displays buttons that allow players to navigate to other pages | |
 
-# PlayerSignupFragment
+# PlayerSignupActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Displays text fields for new players to enter their username and contact information | PlayerController |
