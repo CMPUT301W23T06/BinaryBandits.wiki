@@ -61,7 +61,8 @@
 | Delete a player from the list of players and updates PlayerDB to reflect the changes | |
 | Removes a QRCode from a Player's list of QRCodes scanned and updates PlayerDB to reflect the changes | |
 | Gets and keeps the most current values of every Player in the list of Players from PlayerDB | |
-| Provides Leaderboard with a sorted list of all players queried from PlayerDB | |
+| Notifies LeaderboardController when a Player is created | |
+| Filters Players based on username | |
 
 # QRCode
 | Responsibilities | Collaborators |
@@ -181,7 +182,7 @@
 |------------------|---------------|
 | Display list of all Players based off total score or highest scoring unique QRCode | Player |
 | Each Player displayed is clickable (goes to PlayerActivity) | Leaderboard |
-| Search bar at top to search by username for other Players | |
+| Search bar at top to search by username for other Players | LeaderboardController |
 | Display drop down menu of Player below search bar after entry of username | |    
 | Displays buttons that allow players to navigate to other pages | |
 
@@ -189,12 +190,15 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Display results of a Player search as a list of Players with usernames containing input in search bar | PlayerController |
-| Each Player displayed is clickable (goes to PlayerActivity) | |
+| Each Player displayed is clickable (goes to PlayerProfileFragment) | Player |
 | Displays buttons that allow players to navigate to other pages | |
 
 # LeaderboardController
 | Responsibilities | Collaborators |
 |------------------|---------------|
+| Changes the list of players in Leaderboard when the user requests a different leaderboard (eg. switch from highest total score to highest scoring unique QRCode) | Leaderboard |
+| Provides Leaderboard with a sorted list of all players | LeaderboardFragment |
+| Add a player to the Leaderboard when a Player is created | |
 
 # HomeFragment
 | Responsibilities | Collaborators |
