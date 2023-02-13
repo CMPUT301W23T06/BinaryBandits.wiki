@@ -2,7 +2,7 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Keeps a username of the Player | QRCode |
-| Keeps contact information of the Player | |
+| Keeps contact information of the Player | PlayerController |
 | Keeps a score of the Player |  | 
 | Keeps a Player's avatar as an image | |
 | Keeps total QR codes scanned by the Player | |
