@@ -1,6 +1,6 @@
 ## Screen Descriptions
 
-![Screen Descriptions](https://user-images.githubusercontent.com/90285768/218523693-51f0e1a1-79b6-44d2-bbcf-05ed53566544.png)
+![Screen Descriptions](https://user-images.githubusercontent.com/90285768/218532052-015e884b-8eef-45f7-8da0-faf76f6f9e37.png)
 
 
 ## Storyboard Use Case Flows
