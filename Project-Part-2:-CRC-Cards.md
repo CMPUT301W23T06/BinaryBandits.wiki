@@ -22,9 +22,15 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Displays text fields for new players to enter their username and contact information | PlayerController |
-| Displays a button that sends the inputted username and contact information to PlayerController when clicked | |
+| Displays a button that sends the inputted username and contact information to PlayerController when clicked | AuthenticationController |
 
-# PlayerAuthenticationController
+# PlayerLoginActivity
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Displays text fields for existing players to login to their account | PlayerController |
+| Displays a button to create an account instead | AuthenticationController |
+
+# AuthenticationController
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Ensures that a new Player's username is unique | Player |
