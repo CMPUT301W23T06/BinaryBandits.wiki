@@ -199,7 +199,7 @@
 |------------------|---------------|
 | Changes the list of players in Leaderboard when the user requests a different leaderboard (eg. switch from highest total score to highest scoring unique QRCode) | Leaderboard |
 | Provides Leaderboard with a sorted list of all players | LeaderboardFragment |
-| Add a player to the Leaderboard when a Player is created | |
+| Add a player to the Leaderboard when a Player is created | PlayerController |
 
 # HomeFragment
 | Responsibilities | Collaborators |
