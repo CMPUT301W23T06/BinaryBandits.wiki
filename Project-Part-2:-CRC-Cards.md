@@ -163,7 +163,7 @@
 # MapSearchFragment
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Displays results that match inputted geolocation | MapController |
+| Displays results that match inputted geolocation | QRCodeController |
 | Allow Players to click on a location to go to QRCodeFragment | |
 
 # MapController
