@@ -80,7 +80,7 @@
 | Shows option to include geolocation | QRCode |
 | Shows option to skip all steps | Geolocation |
 | Shows visual representation of QR code | QRCodeController |
-| Shows generated name of QR code | CameraFragment |
+| Shows generated name of QR code | ScannerFragment |
 | Shows points generated | |
 
 # QRCodeFragment
