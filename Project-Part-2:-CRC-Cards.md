@@ -24,9 +24,10 @@
 | Displays text fields for new players to enter their username and contact information | PlayerController |
 | Displays a button that sends the inputted username and contact information to PlayerController when clicked | |
 
-# PlayerSignupController
+# PlayerAuthenticationController
 | Responsibilities | Collaborators |
 |------------------|---------------|
+| | Player |
 
 # PlayerDB
 | Responsibilities | Collaborators |
