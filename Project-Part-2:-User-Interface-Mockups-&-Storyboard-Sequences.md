@@ -6,4 +6,4 @@
 
 ## Storyboard Use Case Flows
 
-![storyboard](https://user-images.githubusercontent.com/92649473/218426900-31c4f27d-206b-47e9-a9bf-44d758e4460a.jpg)
+![Story Board](https://user-images.githubusercontent.com/92649473/218431628-0f8c21e0-723c-40ea-a384-bfe5ffff6419.jpg)
