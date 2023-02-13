@@ -183,3 +183,16 @@
 | Keeps the author of the comment (a player) | Player |
 | Keeps the text of the comment | |
 | Keeps the date of the comment | |
+
+# TwoNavMainActivity
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Gives the user an option to switch between 2 tabs | HomeFragment |
+
+# FourNavMainActivity
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Gives the user an option to switch between 4 tabs | HomeFragment |
+| | LeaderboardFragment |
+| | MapFragment |
+| | PlayerFragment |
