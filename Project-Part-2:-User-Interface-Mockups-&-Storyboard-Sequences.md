@@ -1,6 +1,9 @@
 ## Screen Descriptions
 
-![Screen Descriptions (5)](https://user-images.githubusercontent.com/61075870/218389855-aa227125-2bfa-4c93-aef9-5055540045c2.png)
+![screen descriptions](https://user-images.githubusercontent.com/92649473/218428899-2f1df772-3164-4978-b1cd-223623ff67f7.jpg)
+
+
 
 ## Storyboard Use Case Flows
-![storyboard](https://user-images.githubusercontent.com/105023486/218427240-3ccdd2b8-4a40-4462-a9f3-9ae44d77717f.jpg)
+
+![storyboard](https://user-images.githubusercontent.com/92649473/218426900-31c4f27d-206b-47e9-a9bf-44d758e4460a.jpg)
