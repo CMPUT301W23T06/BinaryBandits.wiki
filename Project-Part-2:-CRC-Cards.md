@@ -2,7 +2,7 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Keeps a username of the Player | QRCode |
-| Keeps contact information of the Player | PlayerController |
+| Keeps contact information of the Player | |
 | Keeps a score of the Player |  | 
 | Keeps a Player's avatar as an image | |
 | Keeps total QR codes scanned by the Player | |
@@ -66,9 +66,9 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Stores generated hash for the QR code (ID) | Player |
-| Stores photo of location | QRCodeController |
-| Stores list of comments | Geolocation |
-| Stores name of QR code | Comment |
+| Stores photo of location | Geolocation |
+| Stores list of comments | Comment |
+| Stores name of QR code | |
 | Stores image/visual representation | |
 | Stores no. of points obtained | |
 | Stores username of player who first scanned it | |
