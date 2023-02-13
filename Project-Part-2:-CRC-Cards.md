@@ -8,7 +8,7 @@
 | Keeps total QR codes scanned by the Player | |
 | Keeps list of QRCodes a Player has scanned | |
 
-# PlayerActivity
+# PlayerProfileFragment
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Displays a list of QR codes a Player has scanned (name and photo of location) | Player | 
@@ -194,4 +194,4 @@
 | Gives the user an option to switch between 4 tabs | HomeFragment |
 | | LeaderboardFragment |
 | | MapFragment |
-| | PlayerFragment |
+| | PlayerProfileFragment |
