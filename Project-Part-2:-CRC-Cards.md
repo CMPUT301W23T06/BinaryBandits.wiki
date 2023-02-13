@@ -12,7 +12,7 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Displays a list of QR codes a Player has scanned (name and photo of location) | Player | 
-| Allow players to select a QR code and go to QRCodeActivity | QRCode |
+| Allow players to select a QR code and go to QRCodeFragment | QRCode |
 | Displays the Player's highest and lowest scores (through queries from PlayerController) | PlayerController |
 | Displays the Player's username and their avatar | |
 | Displays buttons that allow the Player to navigate to other pages | |
@@ -182,7 +182,7 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Display list of all Players based off total score or highest scoring unique QRCode | Player |
-| Each Player displayed is clickable (goes to PlayerActivity) | Leaderboard |
+| Each Player displayed is clickable (goes to PlayerProfiileFragment) | Leaderboard |
 | Search bar at top to search by username for other Players | LeaderboardController |
 | Display drop down menu of Player below search bar after entry of username | |    
 | Displays buttons that allow players to navigate to other pages | |
@@ -204,7 +204,7 @@
 # HomeFragment
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Displays a button that allows players to scan QRCodes (goes to ScannerActivity) | |
+| Displays a button that allows players to scan QRCodes (goes to ScannerFragment) | |
 | Displays buttons that allow players to navigate to other pages | |
 
 # Comment
