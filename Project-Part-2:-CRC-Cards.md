@@ -110,10 +110,11 @@
 # QRCodeController
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Calculate SHA-256 hash | QRCode |
+| Keeps a list of QRCodes | QRCode |
+| Calculate SHA-256 hash | Comment |
 | Generate unique name for QR code | Player |
-| Generate unique visual representation for QR code | Comment |
-| Calculate points for QR code | QRCodeDB |
+| Generate unique visual representation for QR code | QRCodeDB |
+| Calculate points for QR code | |
 | Calculate no. of players that scan QR code | |
 | Link comment to a QR code | |
 | Get all comments on a QR code | |
@@ -154,8 +155,21 @@
 | Displays a map showing QRCodes near the Player's current location | Map |
 | Displays a search bar to allow Players to search by using geolocation | |
 | Displays QRCodes near the Geolocation entered in the search bar | |
-| Allows a Player to click on a QRCode on the map to go to QRCodeActivity | |
+| Allows a Player to click on a QRCode on the map to go to QRCodeFragment | |
 | Displays buttons that allow players to navigate to other pages | |
+
+# MapSearchFragment
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Displays results that match inputted geolocation | MapController |
+| Allow Players to click on a location to go to QRCodeFragment | |
+
+# MapController
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Directs map to current location of Player | Map |
+| Changes a Map's list of nearby QRCodes when a Player's location changes| MapFragment |
+| | QRCodeDB |
 
 # Leaderboard
 | Responsibilities | Collaborators |
@@ -177,6 +191,10 @@
 | Display results of a Player search as a list of Players with usernames containing input in search bar | PlayerController |
 | Each Player displayed is clickable (goes to PlayerActivity) | |
 | Displays buttons that allow players to navigate to other pages | |
+
+# LeaderboardController
+| Responsibilities | Collaborators |
+|------------------|---------------|
 
 # HomeFragment
 | Responsibilities | Collaborators |
