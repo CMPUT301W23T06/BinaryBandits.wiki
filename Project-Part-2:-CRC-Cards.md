@@ -121,6 +121,7 @@
 | Get all comments on a QR code | |
 | Updates QRCodeDB by editing a QRCode | |
 | Delete a QRCode from QRCodeDB by deleting a QRCode from the list of QRCodes | |
+| Filter QRCodes by name or geolocation | |
 
 # ScannerFragment
 | Responsibilities | Collaborators |
