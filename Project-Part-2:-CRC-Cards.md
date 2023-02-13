@@ -36,6 +36,7 @@
 | Ensures that a new Player's username is unique | Player |
 | Add a player to the list of Players and updates PlayerDB to reflect the changes | PlayerSignupActivity |
 | | PlayerDB |
+| | PlayerLoginActivity |
 
 # PlayerDB
 | Responsibilities | Collaborators |
