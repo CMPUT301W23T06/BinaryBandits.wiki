@@ -18,7 +18,7 @@
 | Displays buttons that allow the Player to navigate to other pages | |
 | Displays buttons that allow players to navigate to other pages | |
 
-# PlayerSignupActivity
+# PlayerSignupFragment
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Displays text fields for new players to enter their username and contact information | PlayerController |
@@ -27,7 +27,8 @@
 # PlayerAuthenticationController
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| | Player |
+| Ensures that a new Player's username is unique | Player |
+| Add a player to the list of Players and updates PlayerDB to reflect the changes | |
 
 # PlayerDB
 | Responsibilities | Collaborators |
@@ -46,15 +47,13 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Keeps a list of Players | PlayerDB |
-| Add a player to the list of Players and updates PlayerDB to reflect the changes | Player |
-| Ensures that a new Player's username is unique | PlayerActivity |
+| Sorts the list of players by total score or highest scoring QRCode | Player |
+| Notifies the Player class to update its values | PlayerActivity |
 | Updates PlayerDB by editing a Player | |
 | Delete a player from the list of players and updates PlayerDB to reflect the changes | |
 | Removes a QRCode from a Player's list of QRCodes scanned and updates PlayerDB to reflect the changes | |
 | Gets and keeps the most current values of every Player in the list of Players from PlayerDB | |
-| Sorts the list of players by total score or highest scoring QRCode | |
 | Provides Leaderboard with a sorted list of all players queried from PlayerDB | |
-| Notifies the Player class to update its values | |
 
 # QRCode
 | Responsibilities | Collaborators |
@@ -68,7 +67,7 @@
 | Stores username of player who first scanned it | |
 | Stores geolocation object for QR code | |
 
-# QRCodeEditActivity
+# QRCodeEditFragment
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Shows option to take a photo of the location | Player |
@@ -78,7 +77,7 @@
 | Shows generated name of QR code | CameraFragment |
 | Shows points generated | |
 
-# QRCodeActivity
+# QRCodeFragment
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Shows name of player | Player |
@@ -112,7 +111,7 @@
 | Get all comments on a QR code | |
 | Delete a QR code scan | |
 
-# ScannerActivity
+# ScannerFragment
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Display the Player's camera | ScannerController |
@@ -141,7 +140,7 @@
 | Keeps a list of nearby QRCodes | QRCode |
 | Asks QRCode class for Geolocation of each nearby QRCode | |
 
-# MapActivity
+# MapFragment
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Displays a map showing QRCodes near the Player's current location | Map |
@@ -155,7 +154,7 @@
 |------------------|---------------|
 | Keeps a sorted list of Players | Player |
 
-# LeaderboardActivity
+# LeaderboardFragment
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Display list of all Players based off total score or highest scoring unique QRCode | Player |
@@ -164,14 +163,14 @@
 | Display drop down menu of Player below search bar after entry of username | |    
 | Displays buttons that allow players to navigate to other pages | |
 
-# LeaderboardSearchActivity
+# LeaderboardSearchFragment
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Display results of a Player search as a list of Players with usernames containing input in search bar | PlayerController |
 | Each Player displayed is clickable (goes to PlayerActivity) | |
 | Displays buttons that allow players to navigate to other pages | |
 
-# HomeActivity
+# HomeFragment
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Displays a button that allows players to scan QRCodes (goes to ScannerActivity) | |
