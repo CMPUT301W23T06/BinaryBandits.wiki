@@ -155,7 +155,7 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Displays a map showing QRCodes near the Player's current location | Map |
-| Displays a search bar to allow Players to search by using geolocation | |
+| Displays a search bar to allow Players to search by using geolocation | MapController |
 | Displays QRCodes near the Geolocation entered in the search bar | |
 | Allows a Player to click on a QRCode on the map to go to QRCodeFragment | |
 | Displays buttons that allow players to navigate to other pages | |
