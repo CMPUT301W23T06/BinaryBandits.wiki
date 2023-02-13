@@ -12,6 +12,6 @@
 ## Project Milestones:
 ### Project Part 2
 * [Product Backlog](https://github.com/orgs/CMPUT301W23T06/projects/2)
-* [User Interface Mockups & Storyboard Sequences](https://github.com/CMPUT301W23T06/BinaryBandits/wiki/User-Interface-Mockups-&-Storyboard-Sequences)
+* [User Interface Mockups & Storyboard Sequences](https://github.com/CMPUT301W23T06/BinaryBandits/wiki/Project-Part-2:-User-Interface-Mockups-&-Storyboard-Sequences)
 * [CRC Cards](https://github.com/CMPUT301W23T06/BinaryBandits/wiki/Project-Part-2:-CRC-Cards)
 
