@@ -93,6 +93,7 @@
 # QRCodeDBConnector
 | Responsibilities | Collaborators |
 |------------------|---------------|
+| Connects to the Firebase Firestore database | QRCodeDB |
 
 # QRCodeController
 | Responsibilities | Collaborators |
