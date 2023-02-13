@@ -1,7 +1,6 @@
 ## Planned Meeting:
 |     Date       |      Type        |  
 | ---------------|------------------|
-|     Feb 12     |       Call       | 
 
 
 ## Lab Meetings:
@@ -37,3 +36,13 @@ Topics discussed:
 - Discussed goals for half way check point
 - Planned our next meeting for tomorrow, February 12th, with hopes of finalizing Project Part 2
 
+|     Date       |   Start Time     |    End Time   |      Type     |Missing Members|
+| ---------------|------------------|---------------|---------------|---------------|
+| February 12th  |      8:00pm      |     9:00pm    |   Call        | N/A           |
+
+Topics discussed:
+- Discussed storyboard use case flow
+- Reviewed UI design as a group and gave feedback
+- Reviewed CRC cards as a group and gave feedback
+- Chose user stories to be completed by half way checkpoint
+- Discussed what each member needed to work on before the deadline
