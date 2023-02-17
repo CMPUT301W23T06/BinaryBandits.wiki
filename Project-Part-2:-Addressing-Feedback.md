@@ -1,6 +1,5 @@
 This page contains feedback from our TA mentor! Feedback on this page is to be addressed in the subsequent project part
-## Project Part 2
-### Mockups and Storyboard
+## Mockups and Storyboard
 * Password is not needed (can be removed)
 * Screen for scanning QR code is missing
 * In UI mockups, test cases, and demos: you need to use “realistic” data (data that is actually used in the program, not just placeholder data). 
@@ -9,14 +8,14 @@ This page contains feedback from our TA mentor! Feedback on this page is to be a
 * When a user clicks a pin, a screen showing specific details about the QR code is shown (possibly including photo of location)
 * Instructors recommend to implement estimate of ranking as a percentile or a rating (easier to interpret)
 
-### Product Backlog
+## Product Backlog
 * Unknowns should not be questions (they should be specific exceptions that may occur). Example: US 07.02.01
 
-### CRC Cards
+## CRC Cards
 * Navigation Activities are actually called “breadcrumbs”. Need to rename “TwoNavMainActivity” and “FourNavMainActivity”
 * More feedback from TA mentor will be communicated later
 
-### General
+## General
 * 50% of the project needs to be completed for Project Part 3. But aim to complete everything for Part 3 (so Part 4 is just polishing/debugging).
 * Some difficult parts of the app can be left for Part 4 (eg. map)
 * Prepare UML for next meeting (March 2)
