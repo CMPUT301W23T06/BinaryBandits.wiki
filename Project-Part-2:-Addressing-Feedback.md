@@ -20,4 +20,4 @@ This page contains feedback from our TA mentor! Feedback on this page is to be a
 * 50% of the project needs to be completed for Project Part 3. But aim to complete everything for Part 3 (so Part 4 is just polishing/debugging).
 * Some difficult parts of the app can be left for Part 4 (eg. map)
 * Prepare UML for next meeting (March 2)
-* Shortcomings in Project Parts 2 and 3 are not penalized. But, if issues are still present in Project Part 4 will be penalized.
+* Shortcomings in Project Parts 2 and 3 are not penalized. But, if issues are still present in Project Part 4, shortcomings will be penalized.
