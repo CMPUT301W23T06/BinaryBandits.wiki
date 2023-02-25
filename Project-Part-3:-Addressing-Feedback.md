@@ -1,4 +1,4 @@
-This page contains feedback from our TA mentor! Feedback on this page is to be addressed in the subsequent project part
+This page contains feedback from our TA mentor. Feedback on this page is to be addressed in Project Part 3
 ## Mockups and Storyboard
 * Password is not needed (can be removed)
 * Screen for scanning QR code is missing
