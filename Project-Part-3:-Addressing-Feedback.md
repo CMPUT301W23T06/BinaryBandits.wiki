@@ -12,7 +12,7 @@ This page contains feedback from our TA mentor. Feedback on this page is to be a
 - [ ] Unknowns should not be questions (they should be specific exceptions that may occur). Example: US 07.02.01
 
 ## CRC Cards
-- [x] Navigation Activities are actually called “breadcrumbs”. Need to rename “TwoNavMainActivity” and “FourNavMainActivity”
+- [] Navigation Activities are actually called “breadcrumbs”. Need to rename “TwoNavMainActivity” and “FourNavMainActivity”
 - More feedback from TA mentor will be communicated later
 
 ## General Notes
