@@ -9,7 +9,7 @@ This page contains feedback from our TA mentor. Feedback on this page is to be a
 - [ ] Instructors recommend to implement estimate of ranking as a percentile or a rating (easier to interpret)
 
 ## Product Backlog
-- [ ] Unknowns should not be questions (they should be specific exceptions that may occur). Example: US 07.02.01
+- [x] Unknowns should not be questions (they should be specific exceptions that may occur). Example: US 07.02.01
 
 ## CRC Cards
 - [ ] Navigation Activities are actually called “breadcrumbs”. Need to rename “TwoNavMainActivity” and “FourNavMainActivity”
