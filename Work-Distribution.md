@@ -36,3 +36,14 @@
 - Contributed to project task planning
 
 # Part 3 - Half Way Checkpoint
+## Advik
+
+## Alexander
+
+## Aryaman
+
+## Logan
+
+## Sukhnoor
+
+## Vera
