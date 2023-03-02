@@ -1,4 +1,4 @@
 # UML Diagram
 The UML diagram is still in progress
 
-![UML](https://user-images.githubusercontent.com/90285768/222575421-d4234174-04e1-4da2-9cdb-645dbe1e6453.png)
+![QRHunter_UML_Draft1](https://user-images.githubusercontent.com/90285768/222582442-313add4c-627e-4d64-b739-85ba39a0a3ee.png)
