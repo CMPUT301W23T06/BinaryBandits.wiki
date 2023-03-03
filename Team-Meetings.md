@@ -35,9 +35,9 @@ UML Feedback
 -1 database class (merge PlayerDB and QRCodeDB)
 -Don’t have more than 4 or 5 classes in a row
 -Differentiate by layers (helps readability)
- * Top: Activity
- * Middle: Controllers
- * Bottom: Model
+ - Top: Activity
+ - Middle: Controllers
+ - Bottom: Model
 -If something is deleted, other classes that are contained in a class are deleted as well.
 -For lists, choose a consistent style. Either have a list in the class AND an aggregation/composition or just an aggregation/composition
 -Need to have an inheritance somewhere (demonstrate that you understand the concept!) -> some ideas: TopPlayers, BestQRCodes, others...
