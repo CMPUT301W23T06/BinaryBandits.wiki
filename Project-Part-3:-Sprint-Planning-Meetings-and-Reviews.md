@@ -1,4 +1,4 @@
-# Sprint 1: February 27-March 3
+# Sprint 1: March 6-10
 ## Planning Meeting
 
 
