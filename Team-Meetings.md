@@ -39,6 +39,10 @@ Takeaways: Our TA mentor gave us feedback on our UML diagram
 - For lists, choose a consistent style. Either have a list in the class AND an aggregation/composition or just an aggregation/composition
 - Need to have an inheritance somewhere (demonstrate that you understand the concept!) -> some ideas: TopPlayers, BestQRCodes, others...
 
+To-do:
+- We need to assign user stories to each team member
+- Complete halfway checkpoint user stories before March 13th deadline. Don't forget documentation and test cases!
+
 ## Meeting Logs:
 |     Date       |   Start Time     |    End Time   |      Type     |Missing Members|
 | ---------------|------------------|---------------|---------------|---------------|
