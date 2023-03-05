@@ -28,10 +28,9 @@ Takeaways:
 ### Meeting Minutes 3: March 2 2023
 |     Date       |   Start Time     |    End Time   |      Type     |Missing Members|
 | ---------------|------------------|---------------|---------------|---------------|
-| March 2nd |      5:30pm      |      6:15pm   |   Lab         |     Aryaman Raina       |
+| March 2nd |      5:30pm      |      6:15pm   |   Lab         |     Aryaman Raina  |
 
-Takeaways:
-**UML Feedback**
+Takeaways: Our TA mentor gave us feedback on our UML diagram
 - 1 database class (merge PlayerDB and QRCodeDB)
 - Don’t have more than 4 or 5 classes in a row
 - Differentiate by layers (helps readability) ->Top: Activity, Middle: Controllers, Bottom: Model
