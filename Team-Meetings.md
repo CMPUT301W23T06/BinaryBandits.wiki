@@ -1,6 +1,7 @@
 ## Planned Meeting:
 |     Date       |      Type        |  
 | ---------------|------------------|
+| March 5th      | Call             |
 
 
 ## Meeting Minutes:
