@@ -8,7 +8,7 @@
 | US 01.04.01 | User can see highest and lowest scoring QR codes| S | Low |
 | US 01.05.01 | User can see sum of all their QR scores| S | Low |
 | US 01.06.01 | User can see how many QR codes they've scanned | S | Low |
-| US 01.07.01 | User can see their QR codes | M | Medium |
+| US 01.07.01 | As a player, I want to see other player’s profiles | M | Medium |
 | US 02.01.01 | User can record location photo or geolocation | L | Medium |
 | US 02.05.01 | QR codes to have a unique human readable name | L | High |
 | US 02.06.01 | QR codes to have a unique image | XL | High |
