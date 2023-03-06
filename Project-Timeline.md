@@ -14,8 +14,10 @@
 | US 02.06.01 | QR codes to have a unique image | XL | High |
 | US 04.01.01 | Create profile with a unique username and contact | M | Medium |
 | US 04.02.01 | No log in screen on trusted device| S | Low |
+| US 05.01.01 | User can search for other players | M | Medium |
 | US 07.01.01 | See game-wide high scores of all players| M | Medium |
 | US 08.01.01 | User doesn't want the actual code recorded | S | Low |
 | US 08.02.01 | User able to decline recording geolocation| S | Low |
 | US 09.01.01 | Don't store big images online | S | Medium |
+
 
