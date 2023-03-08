@@ -1,7 +1,7 @@
 ## Planned Meeting:
 |     Date       |      Type        |  
 | ---------------|------------------|
-| March 5th      | Call             |
+|                |                  |    
 
 
 ## Meeting Minutes:
@@ -76,3 +76,11 @@ Topics discussed:
 - Reviewed CRC cards as a group and gave feedback
 - Chose user stories to be completed by half way checkpoint
 - Discussed what each member needed to work on before the deadline
+
+|     Date       |   Start Time     |    End Time   |      Type     |Missing Members|
+| ---------------|------------------|---------------|---------------|---------------|
+| March 5th  |      7:30pm      |     8:10pm    |   Call        | N/A           |
+
+Topics discussed:
+- Assigned user stories to each team member (see Sprint Review 1)
+- Test cases are to be created by members responsible for the user story the test case verifies (eg. the test case for adding a QR code to a player's account should be made by the same person who implemented adding a QR code)
