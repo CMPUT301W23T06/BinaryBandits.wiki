@@ -1,5 +1,5 @@
 # UML Diagram
 The UML diagram will continue to evolve as more user stories are completed
+![qr_hunter_UML_part3](https://user-images.githubusercontent.com/90285768/224760445-5f013e76-c344-4358-af94-76e394dac4f6.png)
 
-![UMLpart3](https://user-images.githubusercontent.com/90285768/224598558-a7b4f66a-cfee-49de-9318-a93a7e3fb706.png)
 
