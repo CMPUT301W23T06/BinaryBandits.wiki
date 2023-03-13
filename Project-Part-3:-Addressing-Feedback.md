@@ -6,7 +6,7 @@ This page contains feedback from our TA mentor. Feedback on this page is to be a
 - [x] Need to add scores for each QR code on Profile page
 - [ ] Users should not be able to see QR code pages for codes they don’t have (i.e. clicking a pin on the map should not take you to QR code page)
 - [ ] When a user clicks a pin, a screen showing specific details about the QR code is shown (possibly including photo of location)
-- [ ] Instructors recommend to implement estimate of ranking as a percentile or a rating (easier to interpret)
+- Instructors recommend to implement estimate of ranking as a percentile or a rating (easier to interpret)
 
 ## Product Backlog
 - [x] Unknowns should not be questions (they should be specific exceptions that may occur). Example: US 07.02.01
