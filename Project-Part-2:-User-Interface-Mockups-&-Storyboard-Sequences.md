@@ -1,6 +1,7 @@
 ## Screen Descriptions
 
-![Screen Descriptions](https://user-images.githubusercontent.com/61075870/224586777-fceefeaa-8da8-4cf2-92d5-f82d632233ee.png)
+
+![Screenshot (64)](https://user-images.githubusercontent.com/61075870/224590405-afa79ed9-136e-4155-9e3d-f3c1c0b96ca3.png)
 
 
 
