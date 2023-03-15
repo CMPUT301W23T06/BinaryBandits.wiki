@@ -43,6 +43,19 @@ To-do:
 - We need to assign user stories to each team member
 - Complete halfway checkpoint user stories before March 13th deadline. Don't forget documentation and test cases!
 
+|     Date       |   Start Time     |    End Time   |      Type     |Missing Members|
+| ---------------|------------------|---------------|---------------|---------------|
+| March 9th |      5:30pm      |      6:15pm   |   Lab         |     N/A  |
+
+Alex was able to get assistance from the TA to resolve his issues with generating javadocs
+Takeaways:
+- Start test cases ASAP. They can be time consuming to write
+- Update UML diagram as the application evolves
+- We are to demo our application using the code we submitted for the halfway checkpoint in next week's lab meeting. Be aware of any outstanding issues and be prepared to explain our code
+
+To-do:
+- Complete halfway checkpoint user stories before March 13th deadline. Don't forget documentation and test cases!
+
 ## Meeting Logs:
 |     Date       |   Start Time     |    End Time   |      Type     |Missing Members|
 | ---------------|------------------|---------------|---------------|---------------|
