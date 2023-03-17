@@ -57,9 +57,11 @@ To-do:
 - Complete halfway checkpoint user stories before March 13th deadline. Don't forget documentation and test cases!
 
 
+### Meeting Minutes 5: March 16 2023
 |     Date       |   Start Time     |    End Time   |      Type     |Missing Members|
 | ---------------|------------------|---------------|---------------|---------------|
 | March 16th |      5:10pm      |      5:40pm   |   Lab         |     N/A  |
+
 We demoed our app in its current state to our TA mentor. Below is the feedback from the demo and outstanding issues:
 * Have all test cases completed for Project Part 4
 * GitHub actions is not set up to run test cases (workflow is not correct)
