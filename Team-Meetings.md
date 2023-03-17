@@ -117,3 +117,18 @@ Topics discussed:
 Topics discussed:
 - Assigned user stories to each team member (see Sprint Review 1)
 - Test cases are to be created by members responsible for the user story the test case verifies (eg. the test case for adding a QR code to a player's account should be made by the same person who implemented adding a QR code)
+
+|     Date       |   Start Time     |    End Time   |      Type     |Missing Members|
+| ---------------|------------------|---------------|---------------|---------------|
+|  March 11th |      10:00am      |     8:00pm    |   In person         |     N/A       |
+Note that not all members were present for the entire meeting
+Takeaways:
+- All user stories for halfway checkpoint were completed in this meeting
+- Team members gave feedback on each other's work
+- Team members helped other members debug
+- Scheduled a meeting for March 12th to debug outstanding issues, address outstanding feedback on Part 2, finish UML, write test cases
+
+|     Date       |   Start Time     |    End Time   |      Type     |Missing Members|
+| ---------------|------------------|---------------|---------------|---------------|
+|  March 12th |      10:00am      |     10:00pm    |   In person         |     Advik Mehta (worked remotely) |
+|             |                   |                |                     | Aryaman Raina |
