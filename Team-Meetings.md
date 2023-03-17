@@ -121,8 +121,9 @@ Topics discussed:
 |     Date       |   Start Time     |    End Time   |      Type     |Missing Members|
 | ---------------|------------------|---------------|---------------|---------------|
 |  March 11th |      10:00am      |     8:00pm    |   In person         |     N/A       |
+
 Note that not all members were present for the entire meeting
-Takeaways:
+Work Completed:
 - All user stories for halfway checkpoint were completed in this meeting
 - Team members gave feedback on each other's work
 - Team members helped other members debug
@@ -132,3 +133,11 @@ Takeaways:
 | ---------------|------------------|---------------|---------------|---------------|
 |  March 12th |      10:00am      |     10:00pm    |   In person         |     Advik Mehta (worked remotely) |
 |             |                   |                |                     | Aryaman Raina |
+
+Note that not all members were present for the entire meeting
+Work Completed:
+- Tests for user stories implemented and model classes were written (Advik, Alex, Logan, Sukhnoor, Vera)
+- Debugged outstanding issues (Alex, Logan, Sukhnoor, Vera)
+- UML diagram while not complete sufficiently communicates the current state of the app (Alex)
+- Feedback on Storyboard/Screen Descriptions was addressed (Logan) 
+- Verified that GitHub page (main branch) has the correct version of the app
