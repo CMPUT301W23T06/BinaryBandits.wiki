@@ -67,7 +67,7 @@ We demoed our app in its current state to our TA mentor. Below is the feedback f
 * GitHub actions is not set up to run test cases (workflow is not correct)
 * Missing javadocs for some classes
 * A less detailed version of QRcode page shows if a player does not have a QRcode (eg. no visual representation)
-### To-do for Part 4: 
+#### To-do for Part 4: 
 * Address Feedback
 * Refine code base/Address issues on GitHub
 * Comments 
