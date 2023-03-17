@@ -77,6 +77,7 @@ We demoed our app in its current state to our TA mentor. Below is the feedback f
 
 
 ## Meeting Logs:
+### In Person Meeting 1: February 8 2023
 |     Date       |   Start Time     |    End Time   |      Type     |Missing Members|
 | ---------------|------------------|---------------|---------------|---------------|
 |  February 8th  |      2:00pm      |     4:40pm    |   In person   |     N/A       |
@@ -88,6 +89,7 @@ We demoed our app in its current state to our TA mentor. Below is the feedback f
 - Assigned roles for UI design, Project backlog and wiki, and CRC cards amongst pairs 
 - Planned our next meeting to be Saturday, Feb 11th
 
+### Online Meeting 1: February 11 2023
 |     Date       |   Start Time     |    End Time   |      Type     |Missing Members|
 | ---------------|------------------|---------------|---------------|---------------|
 | February 11th  |      3:00pm      |     4:00pm    |   Call        | Advik Mehta   |
@@ -99,6 +101,7 @@ We demoed our app in its current state to our TA mentor. Below is the feedback f
 - Discussed goals for half way check point
 - Planned our next meeting for tomorrow, February 12th, with hopes of finalizing Project Part 2
 
+### Online Meeting 2: February 12 2023
 |     Date       |   Start Time     |    End Time   |      Type     |Missing Members|
 | ---------------|------------------|---------------|---------------|---------------|
 | February 12th  |      8:00pm      |     9:00pm    |   Call        | N/A           |
@@ -110,6 +113,7 @@ We demoed our app in its current state to our TA mentor. Below is the feedback f
 - Chose user stories to be completed by half way checkpoint
 - Discussed what each member needed to work on before the deadline
 
+### Online Meeting 3: March 5 2023
 |     Date       |   Start Time     |    End Time   |      Type     |Missing Members|
 | ---------------|------------------|---------------|---------------|---------------|
 | March 5th  |      7:30pm      |     8:10pm    |   Call        | N/A           |
@@ -118,6 +122,7 @@ We demoed our app in its current state to our TA mentor. Below is the feedback f
 - Assigned user stories to each team member (see Sprint Review 1)
 - Test cases are to be created by members responsible for the user story the test case verifies (eg. the test case for adding a QR code to a player's account should be made by the same person who implemented adding a QR code)
 
+### In Person Meeting 2: March 11 2023
 |     Date       |   Start Time     |    End Time   |      Type     |Missing Members|
 | ---------------|------------------|---------------|---------------|---------------|
 |  March 11th |      10:00am      |     8:00pm    |   In person         |     N/A       |
@@ -129,6 +134,7 @@ Note that not all members were present for the entire meeting
 - Team members helped other members debug
 - Scheduled a meeting for March 12th to debug outstanding issues, address outstanding feedback on Part 2, finish UML, write test cases
 
+### In Person Meeting 3: March 12 2023
 |     Date       |   Start Time     |    End Time   |      Type     |Missing Members|
 | ---------------|------------------|---------------|---------------|---------------|
 |  March 12th |      10:00am      |     10:00pm    |   In person         |     Advik Mehta (worked remotely) |
