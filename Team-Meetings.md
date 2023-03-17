@@ -10,7 +10,7 @@
 | ---------------|------------------|---------------|---------------|---------------|
 |  February 9th  |      6:00pm      |     7:20pm    |   Lab         |     N/A       |
 
-Takeaways:
+#### Takeaways:
 - Work on completing parts of every deliverable before meeting with the TA rather than completing an entire deliverable
 - Divide tasks so that at most 2-3 members are working on the same task. It is inefficient to unnecessarily involve all team members in a simple task.
 - Continue to ask questions when needed!
@@ -21,7 +21,7 @@ Takeaways:
 | ---------------|------------------|---------------|---------------|---------------|
 |  February 16th |      6:15pm      |      7:00pm   |   Lab         |     N/A       |
 
-Takeaways:
+#### Takeaways:
 - Address feedback for Project Part 2 deliverables as part of Project Part 3
 - Prepare UML diagram for next meeting (March 2)
 - Aim to finish everything for the halfway checkpoint (it's okay to leave more difficult user stories such as the map for Part 4)
@@ -31,7 +31,7 @@ Takeaways:
 | ---------------|------------------|---------------|---------------|---------------|
 | March 2nd |      5:30pm      |      6:15pm   |   Lab         |     Aryaman Raina  |
 
-Takeaways: Our TA mentor gave us feedback on our UML diagram
+#### Takeaways: Our TA mentor gave us feedback on our UML diagram
 - 1 database class (merge PlayerDB and QRCodeDB)
 - Don’t have more than 4 or 5 classes in a row
 - Differentiate by layers (helps readability) ->Top: Activity, Middle: Controllers, Bottom: Model
@@ -39,7 +39,7 @@ Takeaways: Our TA mentor gave us feedback on our UML diagram
 - For lists, choose a consistent style. Either have a list in the class AND an aggregation/composition or just an aggregation/composition
 - Need to have an inheritance somewhere (demonstrate that you understand the concept!) -> some ideas: TopPlayers, BestQRCodes, others...
 
-To-do:
+#### To-do:
 - We need to assign user stories to each team member
 - Complete halfway checkpoint user stories before March 13th deadline. Don't forget documentation and test cases!
 
@@ -48,12 +48,12 @@ To-do:
 | March 9th |      5:30pm      |      6:15pm   |   Lab         |     N/A  |
 
 Alex was able to get assistance from the TA to resolve his issues with generating javadocs
-Takeaways:
+#### Takeaways:
 - Start test cases ASAP. They can be time consuming to write
 - Update UML diagram as the application evolves
 - We are to demo our application using the code we submitted for the halfway checkpoint in next week's lab meeting. Be aware of any outstanding issues and be prepared to explain our code
 
-To-do:
+#### To-do:
 - Complete halfway checkpoint user stories before March 13th deadline. Don't forget documentation and test cases!
 
 
@@ -81,7 +81,7 @@ We demoed our app in its current state to our TA mentor. Below is the feedback f
 | ---------------|------------------|---------------|---------------|---------------|
 |  February 8th  |      2:00pm      |     4:40pm    |   In person   |     N/A       |
 
-Topics discussed:
+#### Topics discussed:
 - Designed rough draft of UI design
 - Planned app functionality and how we intend to implement user stories
 - Discussed each user story as a team and determined their risk level and story points
@@ -92,7 +92,7 @@ Topics discussed:
 | ---------------|------------------|---------------|---------------|---------------|
 | February 11th  |      3:00pm      |     4:00pm    |   Call        | Advik Mehta   |
 
-Topics discussed:
+#### Topics discussed:
 - Reviewed UI design as a group and gave feedback
 - Reviewed CRC cards as a group and gave feedback
 - Assigned roles for story board flow diagram and page description
@@ -103,7 +103,7 @@ Topics discussed:
 | ---------------|------------------|---------------|---------------|---------------|
 | February 12th  |      8:00pm      |     9:00pm    |   Call        | N/A           |
 
-Topics discussed:
+#### Topics discussed:
 - Discussed storyboard use case flow
 - Reviewed UI design as a group and gave feedback
 - Reviewed CRC cards as a group and gave feedback
@@ -114,7 +114,7 @@ Topics discussed:
 | ---------------|------------------|---------------|---------------|---------------|
 | March 5th  |      7:30pm      |     8:10pm    |   Call        | N/A           |
 
-Topics discussed:
+#### Topics discussed:
 - Assigned user stories to each team member (see Sprint Review 1)
 - Test cases are to be created by members responsible for the user story the test case verifies (eg. the test case for adding a QR code to a player's account should be made by the same person who implemented adding a QR code)
 
@@ -123,7 +123,7 @@ Topics discussed:
 |  March 11th |      10:00am      |     8:00pm    |   In person         |     N/A       |
 
 Note that not all members were present for the entire meeting
-Work Completed:
+#### Work Completed:
 - All user stories for halfway checkpoint were completed in this meeting
 - Team members gave feedback on each other's work
 - Team members helped other members debug
@@ -135,7 +135,7 @@ Work Completed:
 |             |                   |                |                     | Aryaman Raina |
 
 Note that not all members were present for the entire meeting
-Work Completed:
+#### Work Completed:
 - Tests for user stories implemented and model classes were written (Advik, Alex, Logan, Sukhnoor, Vera)
 - Debugged outstanding issues (Alex, Logan, Sukhnoor, Vera)
 - UML diagram while not complete sufficiently communicates the current state of the app (Alex)
