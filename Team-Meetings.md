@@ -56,6 +56,24 @@ Takeaways:
 To-do:
 - Complete halfway checkpoint user stories before March 13th deadline. Don't forget documentation and test cases!
 
+
+|     Date       |   Start Time     |    End Time   |      Type     |Missing Members|
+| ---------------|------------------|---------------|---------------|---------------|
+| March 16th |      5:10pm      |      5:40pm   |   Lab         |     N/A  |
+We demoed our app in its current state to our TA mentor. Below is the feedback from the demo and outstanding issues:
+* Have all test cases completed for Project Part 4
+* GitHub actions is not set up to run test cases (workflow is not correct)
+* Missing javadocs for some classes
+* A less detailed version of QRcode page shows if a player does not have a QRcode (eg. no visual representation)
+To-do for Part 4: 
+* Address Feedback
+* Refine code base/Address issues on GitHub
+* Comments 
+* Map
+* Estimate Player Ranking
+* Test Cases (Unit tests/Intent tests)
+
+
 ## Meeting Logs:
 |     Date       |   Start Time     |    End Time   |      Type     |Missing Members|
 | ---------------|------------------|---------------|---------------|---------------|
