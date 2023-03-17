@@ -31,7 +31,8 @@
 | ---------------|------------------|---------------|---------------|---------------|
 | March 2nd |      5:30pm      |      6:15pm   |   Lab         |     Aryaman Raina  |
 
-#### Takeaways: Our TA mentor gave us feedback on our UML diagram
+#### Takeaways: 
+Our TA mentor gave us feedback on our UML diagram
 - 1 database class (merge PlayerDB and QRCodeDB)
 - Don’t have more than 4 or 5 classes in a row
 - Differentiate by layers (helps readability) ->Top: Activity, Middle: Controllers, Bottom: Model
@@ -43,6 +44,7 @@
 - We need to assign user stories to each team member
 - Complete halfway checkpoint user stories before March 13th deadline. Don't forget documentation and test cases!
 
+## Meeting Minutes 4: March 9th 2023
 |     Date       |   Start Time     |    End Time   |      Type     |Missing Members|
 | ---------------|------------------|---------------|---------------|---------------|
 | March 9th |      5:30pm      |      6:15pm   |   Lab         |     N/A  |
