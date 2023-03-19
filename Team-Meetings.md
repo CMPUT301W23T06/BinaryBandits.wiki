@@ -75,6 +75,7 @@ We demoed our app in its current state to our TA mentor. Below is the feedback f
 * Comments 
 * Map
 * Estimate Player Ranking
+* QR Code Leaderboard
 * Test Cases (Unit tests/Intent tests)
 
 
