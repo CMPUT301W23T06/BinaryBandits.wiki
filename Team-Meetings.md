@@ -78,6 +78,35 @@ We demoed our app in its current state to our TA mentor. Below is the feedback f
 * QR Code Leaderboard
 * Test Cases (Unit tests/Intent tests)
 
+### Meeting Minutes 6: March 23 2023
+|     Date       |   Start Time     |    End Time   |      Type     |Missing Members|
+| ---------------|------------------|---------------|---------------|---------------|
+| March 23rd |      5:00pm      |      5:10pm   |   Lab         |     Advik Mehta  |
+| | | | Aryaman Raina (lab conflict) |
+
+#### Topics discussed:
+Today we discussed the final presentation. Here are some notes about the presentation:
+* Presentation is on April 6th during the lab session
+* High percentage of mark in Project Part 4
+* 4 minutes
+* In front of whole lab
+* All members must be present
+* Professors sitting in front of classroom as customers
+* Interact with audience and be audible
+* Discuss features, why someone should download app
+* Should present user stories in a planned order
+* Realistic data (need to get rid of test players for presentation)
+* Save extra features for the end and present them if there is time
+* No need to show non-essential features such as log in
+* Arrive early to test laptop with projector (a team member must use their laptop for the presentation)
+* Some teams use two devices (emulators) to show interaction between multiple users
+* Some teams use their physical Android phone in their presentations. Look into FlyDroid to record app on physical device
+* Record all user scenarios as pre-recorded video in case presentation goes wrong
+
+General:
+* Feedback on Part 3 will be made available by Monday (mostly UML feedback)
+* Try to finish as much as possible for next meeting to get final feedback before presentation
+
 
 ## Meeting Logs:
 ### In Person Meeting 1: February 8 2023
