@@ -82,7 +82,7 @@ We demoed our app in its current state to our TA mentor. Below is the feedback f
 |     Date       |   Start Time     |    End Time   |      Type     |Missing Members|
 | ---------------|------------------|---------------|---------------|---------------|
 | March 23rd |      5:00pm      |      5:10pm   |   Lab         |     Advik Mehta  |
-| | | | Aryaman Raina (lab conflict) |
+| | | | | Aryaman Raina (lab conflict) |
 
 #### Topics discussed:
 Today we discussed the final presentation. Here are some notes about the presentation:
