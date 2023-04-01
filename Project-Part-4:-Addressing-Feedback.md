@@ -22,7 +22,7 @@ Complete
 Complete
 
 # Sprint Planning and Reviews:
-* Last meeting was 12th March? :S
+* Last meeting was 12th March? (i.e. update meeting minute to include recent meetings)
 
 # Demonstration:
 * connected to the firestore
