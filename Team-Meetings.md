@@ -208,9 +208,9 @@ Note that not all members were present for the entire meeting
 |             |                   |                |                     | Logan Hepfner |
 
 #### Topics discussed:
--Resolved merge conflicts on files we were both working on
--Logan continued to work on the comments feature
--Alex started working on the Map functionality (using the Google Maps API with no markers provided by Sukhnoor)
+- Resolved merge conflicts on files we were both working on
+- Logan continued to work on the comments feature
+- Alex started working on the Map functionality (using the Google Maps API with no markers provided by Sukhnoor)
 
 ### In Person Meeting 5: April 1 2023
 |     Date       |   Start Time     |    End Time   |      Type     |Missing Members|
