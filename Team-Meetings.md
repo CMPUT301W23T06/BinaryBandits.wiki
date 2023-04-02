@@ -107,6 +107,17 @@ General:
 * Feedback on Part 3 will be made available by Monday (mostly UML feedback)
 * Try to finish as much as possible for next meeting to get final feedback before presentation
 
+### Meeting Minutes 7: March 23 2023
+|     Date       |   Start Time     |    End Time   |      Type     |Missing Members|
+| ---------------|------------------|---------------|---------------|---------------|
+| March 23rd |      4:00pm      |      4:30pm   |   Lab         |  |
+| | | | | |
+#### Topics discussed:
+* The TA answered some questions we had about the presentation
+* Presentation Format: 4 minutes for presenting app, 1 minute to set up projector, 2 minutes for answering questions
+* Members shared their progress on the user stories
+* Clarification on Part 3 feedback
+
 
 ## Meeting Logs:
 ### In Person Meeting 1: February 8 2023
@@ -179,3 +190,35 @@ Note that not all members were present for the entire meeting
 - UML diagram while not complete sufficiently communicates the current state of the app (Alex)
 - Feedback on Storyboard/Screen Descriptions was addressed (Logan) 
 - Verified that GitHub page (main branch) has the correct version of the app
+
+### Online Meeting 4: March 27 2023
+|     Date       |   Start Time     |    End Time   |      Type     |Missing Members|
+| ---------------|------------------|---------------|---------------|---------------|
+|  March 27th |      6:30pm      |     7:20pm    |   Online       |     Aryaman Raina |
+|             |                   |                |                     | Vera Maoued |
+
+#### Topics discussed:
+- Everyone reported their progress on the remaining user stories
+- Group members asked questions about areas on uncertainty
+
+### In Person Meeting 4: March 31 2023
+|     Date       |   Start Time     |    End Time   |      Type     | Members Present|
+| ---------------|------------------|---------------|---------------|---------------|
+|  April 1st |      2:30pm      |     5:00pm    |   In person         |   Alexander Nguyen |
+|             |                   |                |                     | Logan Hepfner |
+
+#### Topics discussed:
+-Resolved merge conflicts on files we were both working on
+-Logan continued to work on the comments feature
+-Alex started working on the Map functionality (using the Google Maps API with no markers provided by Sukhnoor)
+
+### In Person Meeting 5: April 1 2023
+|     Date       |   Start Time     |    End Time   |      Type     |Missing Members|
+| ---------------|------------------|---------------|---------------|---------------|
+|  April 1st |      10:00am      |     7:30pm    |   In person         |   Aryaman Raina |
+|             |                   |                |                     |  |
+#### Work Completed:
+- Map functionality fully completed
+- Started working on UI tests for Part 4
+- Improved the application UI
+- Debugged outstanding issues
