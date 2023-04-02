@@ -215,12 +215,12 @@
 | Keeps the text of the comment | |
 | Keeps the date of the comment | |
 
-# TwoBottomNavigationActivity
+# TwoButtonBreadcrumb
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Gives the user an option to switch between 2 tabs | HomeFragment |
 
-# FourBottomNavigationMainActivity
+# FourButtonBreadcrumb
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Gives the user an option to switch between 4 tabs | HomeFragment |
