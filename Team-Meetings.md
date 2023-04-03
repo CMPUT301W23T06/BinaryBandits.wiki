@@ -226,7 +226,7 @@ Note that not all members were present for the entire meeting
 ### In Person Meeting 6: April 2 2023
 |     Date       |   Start Time     |    End Time   |      Type     |Missing Members|
 | ---------------|------------------|---------------|---------------|---------------|
-|  April 2nd |      10:00am      |     ?    |   In person         |   Advik Mehta |
+|  April 2nd |      10:00am      |     10:00pm    |   In person         |   Advik Mehta (worked remotely) |
 |             |                   |                |                     | Aryaman Raina |
 #### Work Completed:
 - All user stories finished at this point
