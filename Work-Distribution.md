@@ -78,7 +78,7 @@ All team members were expected to write javadocs for the functions they wrote
 * Updated UML diagram
 
 ## Aryaman
-* Unfortunately, Aryaman did not contribute anything of significance for this checkpoint
+* ???
 
 ## Logan
 * Comment Functionality (US 02.02.01)
