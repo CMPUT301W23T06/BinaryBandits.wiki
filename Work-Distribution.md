@@ -64,3 +64,34 @@ All team members were expected to write javadocs for the functions they wrote
 * Player Profile functionality (US 01.03.01, US 01.04.01, US 01.05.01, US 01.06.01)
 * Contributed to UML diagram
 * Contributed to test cases
+
+# Part 4 - Final Checkpoint
+All team members were expected to write javadocs for the functions they wrote
+## Advik
+* Contributed to retrieving location image from Firebase (US 02.01.01)
+* Contributed to UI improvements
+
+## Alexander
+* Contributed to Map functionality (US 05.02.01, US 06.01.01)
+* See other players and estimate of rank (US 02.04.01, US 07.02.01)
+* Contributed to test cases
+* Updated UML diagram
+
+## Aryaman
+* Unfortunately, Aryaman did not contribute anything of significance for this checkpoint
+
+## Logan
+* Comment Functionality (US 02.02.01)
+* Addressed outstanding TA feedback on storyboard and screen descriptions
+* Contributed to test cases
+
+## Sukhnoor
+* Contributed to Map functionality (US 05.02.01)
+* Contributed to UI improvements
+* Added confetti used when a user scans a QR code
+* Contributed to test cases
+
+## Vera
+* Contributed to retrieving location image from Firebase (US 02.01.01)
+* Contributed to UI improvements
+* Contributed to test cases
