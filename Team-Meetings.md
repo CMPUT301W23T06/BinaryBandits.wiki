@@ -200,9 +200,9 @@ Note that not all members were present for the entire meeting
 #### Topics discussed:
 - Everyone reported their progress on the remaining user stories
 - Group members asked questions about areas of uncertainty:
-   -How to restructure the database so only QR code names are saved in Player documents?
-   -How to implement maps as a Fragment rather than an Activity?
-   -Are Comments connected to Player or QRCodes?
+   * How to restructure the database so only QR code names are saved in Player documents?
+   * How to implement maps as a Fragment rather than an Activity?
+   * Are Comments connected to Player or QRCodes?
 
 
 ### In Person Meeting 4: March 31 2023
