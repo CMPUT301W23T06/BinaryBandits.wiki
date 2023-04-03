@@ -222,3 +222,15 @@ Note that not all members were present for the entire meeting
 - Started working on UI tests for Part 4
 - Improved the application UI
 - Debugged outstanding issues
+
+### In Person Meeting 6: April 2 2023
+|     Date       |   Start Time     |    End Time   |      Type     |Missing Members|
+| ---------------|------------------|---------------|---------------|---------------|
+|  April 2nd |      10:00am      |     ?    |   In person         |   Advik Mehta |
+|             |                   |                |                     | Aryaman Raina |
+#### Work Completed:
+- All user stories finished at this point
+- Continued working on the UI tests for Part 4
+- Addressed TA feedback from Part 3
+- UML diagram
+- Debugged outstanding issues
