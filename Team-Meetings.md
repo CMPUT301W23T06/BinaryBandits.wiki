@@ -220,7 +220,7 @@ Note that not all members were present for the entire meeting
 |     Date       |   Start Time     |    End Time   |      Type     |Missing Members|
 | ---------------|------------------|---------------|---------------|---------------|
 |  April 1st |      10:00am      |     7:30pm    |   In person         |   Aryaman Raina |
-|             |                   |                |                     |  |
+
 #### Work Completed:
 - Map functionality fully completed
 - Started working on UI tests for Part 4
@@ -232,6 +232,7 @@ Note that not all members were present for the entire meeting
 | ---------------|------------------|---------------|---------------|---------------|
 |  April 2nd |      10:00am      |     10:00pm    |   In person         |   Advik Mehta (worked remotely) |
 |             |                   |                |                     | Aryaman Raina |
+
 #### Work Completed:
 - All user stories finished at this point
 - Continued working on the UI tests for Part 4
