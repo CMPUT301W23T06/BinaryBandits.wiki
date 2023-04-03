@@ -205,7 +205,7 @@ Note that not all members were present for the entire meeting
    * Are Comments connected to Player or QRCodes?
 
 
-### In Person Meeting 4: March 31 2023
+### In Person Meeting 4 (One-on-one meeting): March 31 2023
 |     Date       |   Start Time     |    End Time   |      Type     | Members Present|
 | ---------------|------------------|---------------|---------------|---------------|
 |  March 31st |      2:30pm      |     5:00pm    |   In person         |   Alexander Nguyen |
