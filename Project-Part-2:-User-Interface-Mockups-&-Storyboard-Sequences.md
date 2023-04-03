@@ -1,6 +1,5 @@
 ## Screen Descriptions
 
-![Screen Descriptions (2)-1](https://user-images.githubusercontent.com/90285768/229589750-c74d4632-a1db-49df-9cd8-d3c6b19bf940.png)
 ![Screen Descriptions (3)-1](https://user-images.githubusercontent.com/90285768/229592388-2901915e-8807-45f4-abb1-acac319516dd.png)
 
 
