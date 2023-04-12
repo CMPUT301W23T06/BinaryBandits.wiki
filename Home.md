@@ -1,4 +1,5 @@
 # Welcome to the BinaryBandits wiki!
+![QR Bandits](https://user-images.githubusercontent.com/92649473/231332966-c96ededc-367a-4ebf-85b1-2eeef3f67056.png)
 ## Team Members:
 | GitHub Name    | Full Name        | CCID          |
 | ---------------|------------------|---------------|
